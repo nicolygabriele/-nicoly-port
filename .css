@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300&display=swap');
+
+:root {
+    --cor-primaria: #FF862A;
+    --cor-secundaria: #FF6F61;
+    --cor-contraste: #6A5ACD;
+    --cor-fundo: #F1F1F1;
+    --cor-texto: #333;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo);
+}
+
+h1, h2, h3 {
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    background: linear-gradient(135deg, #FF862A, #FF6F61);
+    color: #fff;
+    padding: 2rem 0;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 2rem;
+    z-index: 1000;
+}
+
+#botao-acessibilidade {
+    border: none;
+    background-color: #FF862A;
+    color: white;
+    font-weight: bold;
+}
+
+#opcoes-acessibilidade {
+    display: none;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+#opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    border: none;
+    background-color: #FF6F61;
+    color: white;
+    font-weight: bold;
+}
+
+.inicio-fundo {
+    background-color: var(--cor-primaria);
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.inicio-texto {
+    max-width: 600px;
+}
+
+#tropicalia {
+    background: linear-gradient(135deg, rgba(255, 134, 42, 0.8), rgba(255, 111, 97, 0.8));
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    border-radius: 10px;
+    width: 200px;
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+#contato {
+    background-color: #333;
+    color: #fff;
+}
+
+footer {
+    background-color: #f8f9fa;
+    padding: 1rem;
+}
+
+footer i {
+    font-size: 2rem;
+    margin: 0 10px;
+    color: #333;
+}
+
+footer i:hover {
+    color: #FF862A;
+}
